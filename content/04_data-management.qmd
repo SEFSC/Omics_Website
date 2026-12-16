@@ -2,4 +2,8 @@
 title: Data Management
 ---
 
-Content forthcoming!
+Currently, data is backed up on the shared google drive [NMFS SEFSC MMTD Genomics Raw Data](https://drive.google.com/drive/folders/0ADrPFIrwOyFKUk9PVA). 
+
+This directory will ultimately be backed up in the MMTD google bucket as well. 
+
+
