@@ -145,7 +145,7 @@
     "href": "content/04_data-management.html",
     "title": "Data Management",
     "section": "",
-    "text": "Content forthcoming!",
+    "text": "Currently, data is backed up on the shared google drive NMFS SEFSC MMTD Genomics Raw Data.\nThis directory will ultimately be backed up in the MMTD google bucket as well.",
     "crumbs": [
       "Data Management"
     ]
